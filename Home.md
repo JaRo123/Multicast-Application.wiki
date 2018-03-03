@@ -22,6 +22,12 @@ Fig. 3 The Tree Structure for transmitting data between different VMs
 
 **Results and Discussion**
 After running the code and adjusting the IP address, the VM2 will wait until we hit a in the keyboard in the server. This remover the waiting time that we have during the seting up time of different machines. Here are some of the results I got from Running the Line Structure code.
+
 ![](https://github.com/JaRo123/Multicast-Application/blob/master/Tree%20Results.JPG)
 
 Fig. 4. The results of Run the model in Tree Structure
+
+https://github.com/JaRo123/Multicast-Application/blob/master/StarResults.JPG
+
+Fig. 9. The results of Run the model in Star Structure
+
