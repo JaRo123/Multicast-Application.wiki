@@ -27,7 +27,17 @@ After running the code and adjusting the IP address, the VM2 will wait until we 
 
 Fig. 4. The results of Run the model in Tree Structure
 
-https://github.com/JaRo123/Multicast-Application/blob/master/StarResults.JPG
+![](https://github.com/JaRo123/Multicast-Application/blob/master/StarResults.JPG)
 
-Fig. 9. The results of Run the model in Star Structure
+Fig. 5. The results of Run the model in Star Structure
 
+
+The performance of different methods based on the run that I have done and the projection from VM five to VM 11 is presented in the following table:
+
+![](https://github.com/JaRo123/Multicast-Application/blob/master/Table.JPG)
+
+And Finally figure 6 presents the results of latancy for connecting the Virtual Machines in different methods. 
+
+![](https://github.com/JaRo123/Multicast-Application/blob/master/Results.jpg)
+
+Fig. 6. Latency Performance Evaluation in three methods
